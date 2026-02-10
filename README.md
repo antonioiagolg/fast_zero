@@ -1,4 +1,4 @@
-# Curso FastAPI do zero, by Dunossauro v2025
+# FastAPI course from zero, by Dunossauro v2025
 
 ## Pre-requisites
 
@@ -26,11 +26,12 @@ poetry add fastapi[standard]
 ```
 
 ## Installing dev dependencies
+
 ```
 poetry add --group dev ruff
 ```
 
-### Configuring Ruff
+## Configuring Ruff
 
 For this project, we are going to use Ruff. The linter and formatter uses the following configuration:
 ```
